@@ -1,0 +1,12 @@
+{
+  "name": "repodig",
+  "version": "0.1.0",
+  "description": "Turn any git repo into a mining game. Dig through your commits, unearth the files you deleted.",
+  "bin": { "repodig": "bin/repodig.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18" },
+  "keywords": ["git", "game", "visualization", "commit-history", "vibe-coding", "claude-code", "codex", "cli"],
+  "repository": { "type": "git", "url": "git+https://github.com/just-kanak/repodig.git" },
+  "license": "MIT"
+}
